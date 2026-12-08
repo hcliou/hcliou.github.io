@@ -245,7 +245,11 @@ defaults:
       layout: talk
       author_profile: true
       share: true
-
+  # working-paper PDFs: keep out of sitemap.xml
+  - scope:
+      path: "files/working-papers"
+    values:
+      sitemap: false
 # Sass/SCSS
 sass:
   sass_dir: _sass
