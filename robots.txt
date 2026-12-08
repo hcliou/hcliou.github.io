@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /files/working-papers/
+
+Sitemap: https://hcliou.github.io/sitemap.xml
